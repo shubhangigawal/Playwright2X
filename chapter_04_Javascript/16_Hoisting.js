@@ -10,3 +10,4 @@ console.log(greeting); //Hello, world!
 //console.log(greeting); <--undefined
 //greeting = "hello world"; <--assignment happens here,
 //console.log(greeting); <--hello world
+
