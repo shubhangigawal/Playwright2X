@@ -4,3 +4,4 @@ let b = a_post++;
 console.log(b);     // 10
 
 console.log(a_post); // 11
+

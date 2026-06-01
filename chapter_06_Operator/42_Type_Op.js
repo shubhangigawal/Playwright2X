@@ -6,3 +6,11 @@ console.log(typeof 31.5); // float -> number
 //(typeof true//boolean
 // 
 console.log(typeof []); //-> object)
+
+//Nested Ternary Operator   
+
+let age = 25;
+let lifeStage = age < 13 ? "Child" : age < 20 ? "Teenager" : age < 60 ? "Adult" : "Senior";
+console.log(lifeStage); // Adult
+
+
